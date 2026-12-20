@@ -1,0 +1,25 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+.env.*
+
+# Vector database
+vectorstore/
+chroma.sqlite3
+
+# Logs
+*.log
+
+# ZIP files
+*.zip
+
+# Operating system files
+.DS_Store
+Thumbs.db
+.vscode/
